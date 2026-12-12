@@ -7,6 +7,8 @@ O conceito: **rolar a página é entrar na loja**. A câmera começa na calçada
 na porta e atravessa a loja, o banho & tosa e a clínica veterinária, até sair na creche ao pôr do sol.
 É uma única caminhada, sem cortes entre os ambientes.
 
+**Ver online:** https://patrickbrayam911.github.io/PET-SHOP/
+
 | Loja | Banho & tosa |
 |---|---|
 | ![Loja com prateleiras de ração e o gato](docs/screenshots/loja.jpg) | ![Banho & tosa com o poodle na mesa](docs/screenshots/banho-e-tosa.jpg) |
