@@ -1,0 +1,16 @@
+# Ferramentas locais do agente (skills instaladas, configurações)
+.agents/
+.claude/
+skills-lock.json
+
+# Vídeos brutos do Higgsfield (~75 MB) — ficam só no disco/OneDrive.
+# Os vídeos que o site usa estão em assets/vid e são versionados.
+producao/originais/
+
+# Pasta de trabalho usada ao refazer trechos (ver README, seção 5)
+trabalho/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
